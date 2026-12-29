@@ -1,6 +1,6 @@
 ![Fritz Sengelmann · Backend Lead Developer in Zürich – leuchtende Berge und ein Pixelhund](assets/alpen.gif)
 
-[LinkedIn](https://www.linkedin.com/in/fritz-sengelmann-56a2a11b1) · [Sengelmann Consulting](https://sengelmann-consulting.ch/) · [Kontakt](https://sengelmann-consulting.ch/#kontakt)
+[Portfolio](https://sengelmann-consulting.ch/portfolio/) · [LinkedIn](https://www.linkedin.com/in/fritz-sengelmann-56a2a11b1) · [Sengelmann Consulting](https://sengelmann-consulting.ch/) · [Kontakt](https://sengelmann-consulting.ch/#kontakt)
 
 ## Hoi, ich bin Fritz 👋
 
